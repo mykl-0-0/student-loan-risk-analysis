@@ -2,7 +2,7 @@
 
 **How did student loan delinquency in 2025 compare with the year before and with 2019?** Nationally, 8.25% of outstanding student loan balances were at least 90 days past due or in default in Q4 2025. That was **7.72 percentage points above 2024** and **2.83 points below 2019**. Across the 50 states, 48 had lower rates than in 2019. Montana and Wyoming were the exceptions.
 
-[Download the Power BI report](powerbi/Student_Loan_Analytics.pbix) · [Explore the Python notebook](notebooks/01_data_exploration.ipynb) · [Read the SQL analyses](sql/analysis/)
+[View the dashboard (PDF)](docs/student-loan-dashboard.pdf) · [Download Power BI (.pbix)](https://github.com/mykl-0-0/student-loan-risk-analysis/raw/refs/heads/main/powerbi/Student_Loan_Analytics.pbix) · [Python notebook](notebooks/01_data_exploration.ipynb) · [SQL analyses](sql/analysis/)
 
 ![National delinquency fell from 11.08% in 2019 to 0.53% in 2024 before rising to 8.25% in 2025. Mississippi led the states at 13.38%.](docs/delinquency.png)
 
@@ -12,13 +12,25 @@ Section 4.1 of the [notebook](notebooks/01_data_exploration.ipynb) recreates thi
 
 ## Explore the Power BI report
 
-Download the PBIX and open it in Power BI Desktop. The saved report includes imported data. You only need SQL Server to refresh it.
+The [three-page PDF](docs/student-loan-dashboard.pdf) shows the 2025 view. Click any preview to enlarge it. To change years and explore tooltips, [download the report](https://github.com/mykl-0-0/student-loan-risk-analysis/raw/refs/heads/main/powerbi/Student_Loan_Analytics.pbix) and open it in Power BI Desktop. The data are included. SQL Server is only needed for a refresh.
 
-| Page | What to explore |
-| --- | --- |
-| Executive Overview | Select 2025 and then 2019. Compare national debt per capita, delinquency and year-over-year changes alongside unemployment and inflation. |
-| Geographic Risk | Compare the map with the ten highest state delinquency rates. The legend runs from lower to higher rates within the selected year. Hover over a state for debt per capita. |
-| Economic Analysis | Use the two cards to check December unemployment and annual inflation for the selected year, then see how adjusting for inflation changes the debt trend. |
+### Executive Overview
+
+National debt per capita fell 1.80% to $5,460 in 2025 while the delinquent share rose to 8.25%. Select 2019 in Power BI to compare both measures with their pre-pandemic levels.
+
+[![Executive Overview showing U.S. debt per capita and 90-day delinquency trends from 2003 to 2025](docs/executive-overview.png)](docs/executive-overview.png)
+
+### Geographic Risk
+
+Mississippi led the 50 states at 13.38%, followed by Louisiana at 11.89%. The map compares states within the selected year. Hover over a state in Power BI to see debt per capita.
+
+[![Geographic Risk showing the ten highest state delinquency rates and a shaded U.S. map](docs/geographic-risk.png)](docs/geographic-risk.png)
+
+### Economic Analysis
+
+In December 2025, unemployment was 4.40% and annual inflation was 2.65%. The chart on the right compares debt per capita before and after adjusting for inflation.
+
+[![Economic Analysis showing unemployment, inflation and student debt in reported and inflation-adjusted dollars](docs/economic-analysis.png)](docs/economic-analysis.png)
 
 **Reading the two debt lines.** The teal line shows the amount reported each year (nominal debt). The slate blue line expresses each amount in December 2025 purchasing power (real debt). For example, $5,510 in 2019 had about the same purchasing power as $6,946 in 2025. Both lines meet at $5,460 in 2025 because that is the reference year. The adjustment uses consumer prices and does not measure affordability relative to income.
 
