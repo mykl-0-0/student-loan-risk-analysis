@@ -1,0 +1,12 @@
+.venv/
+data/
+__pycache__/
+.archive/
+.ipynb_checkpoints/
+
+# Local editor settings and application drafts
+.vscode/
+docs/application-copy.md
+.env
+.env.*
+~$*
